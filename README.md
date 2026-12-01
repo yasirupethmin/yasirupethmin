@@ -43,6 +43,12 @@
   <a href="https://github.com/yasirupethmin/songfinder">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=yasirupethmin&repo=songfinder&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9" alt="songfinder" />
   </a>
+  <img src="./assets/card-anything-to-md.svg" alt="anything-to-md (Private)" />
+  <br />
+  <a href="https://copyright.yasiru.space">
+    <img src="./assets/card-copyright.svg" alt="copyright.yasiru.space" />
+  </a>
+  <img src="./assets/card-bpms.svg" alt="BPMs (Private)" />
 </div>
 
 <br />
@@ -80,6 +86,33 @@
   <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
 </div>
 
+<br />
+
+<details>
+  <summary><strong>🎧 MINTH — Studio & Audio Production Rig</strong></summary>
+
+  <br />
+
+  - **DAWs:** FL Studio · Ableton Live
+  - **Audio Interface:** Universal Audio Volt 2
+  - **Plugins & Instruments:** iZotope · FabFilter · Kontakt · Universal Audio (UAD)
+  - **Genres:** EDM · UK Bass House · Trap · Pop
+  - **Audio Dev:** C++ / JUCE VST utilities & DSP experiments
+
+</details>
+
+<details>
+  <summary><strong>💻 Dev Environment & Daily Workflow</strong></summary>
+
+  <br />
+
+  - **OS:** Windows & Linux Mint (dual-boot)
+  - **Editors & CLI:** VS Code · WSL (Debian) · GitHub Codespaces
+  - **Browser & Philosophy:** Brave · lightweight, low-overhead native apps (Rust + Tauri over Electron)
+  - **Deploy & Infra:** Cloudflare · Vercel · GitHub Pages · Render · n8n
+
+</details>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### `// on rotation (MINTH)`
@@ -89,6 +122,14 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=t596rjmxqvh4txdfios9imdu0&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color=3fb950&bar_color_cover=true" alt="Spotify Now Playing" />
   </a>
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `// weekly coding time`
+
+<!--START_SECTION:waka-->
+_WakaTime stats will appear here automatically after adding `WAKATIME_API_KEY` to repository secrets and running the workflow._
+<!--END_SECTION:waka-->
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -105,6 +146,16 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yasirupethmin&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3fb950&area=true&area_color=58a6ff&hide_border=true" alt="Activity Graph" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+    <img alt="3D Isometric Contribution Graph" src="./profile-3d-contrib/profile-night-green.svg" />
+  </picture>
 </div>
 
 <br />
