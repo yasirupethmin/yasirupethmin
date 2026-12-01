@@ -9,7 +9,7 @@
 
 <!-- 2. Animated Typing Subtitle -->
 <a href="https://yasiru.space">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E6EDF3¢er=true&vCenter=true&width=680&lines=Full-Stack+Web+%26+Rust%2FTauri+Developer;Audio+Plugin+Dev+(C%2B%2B%2FJUCE)+%26+Producer+(MINTH);Building+fast+tools+and+electronic+music+from+Sri+Lanka" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E6EDF3&width=680&lines=Full-Stack+Web+%26+Rust%2FTauri+Developer;Audio+Plugin+Dev+(C%2B%2B%2FJUCE)+%26+Producer+(MINTH);Building+fast+tools+and+electronic+music+from+Sri+Lanka" alt="Typing SVG" />
 </a>
 
 <!-- 3. Social, Contact & Profile Views Bar -->
@@ -118,4 +118,4 @@
 </div>
 
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:58a6ff,100:3fb950&height=110§ion=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:0d1117,50:58a6ff,100:3fb950&height=110" width="100%" alt="" />
